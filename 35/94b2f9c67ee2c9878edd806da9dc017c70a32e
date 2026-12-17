@@ -1,0 +1,18 @@
+CHANGELOG.md
+  h_10198c50331c0f 3
+crates/vt_workspace/src/lib.rs
+  h_10198c50331c0f 21,208-209,244-249,251-263,265-270,891-944
+crates/vt_workspace/src/package.rs
+  h_10198c50331c0f 3,14-19,56,67-77
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.24",
+  "base_commit_sha": "3594b2f9c67ee2c9878edd806da9dc017c70a32e",
+  "prompts": {},
+  "humans": {
+    "h_10198c50331c0f": {
+      "author": "亚亥yahai <shenyuyou@xiaohongshu.com>"
+    }
+  }
+}
